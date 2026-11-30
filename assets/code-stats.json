@@ -1,53 +1,53 @@
 {
-  "generated": "2026-11-23",
-  "authored_commits": 7763,
+  "generated": "2026-11-30",
+  "authored_commits": 10397,
   "merged_prs": 0,
   "merged_pr_repos": 0,
   "languages": [
     {
       "name": "Python",
-      "lines": 651827,
-      "percent": 81.7
+      "lines": 746497,
+      "percent": 73.6
+    },
+    {
+      "name": "C#",
+      "lines": 59520,
+      "percent": 5.9
+    },
+    {
+      "name": "C",
+      "lines": 54769,
+      "percent": 5.4
+    },
+    {
+      "name": "Rust",
+      "lines": 44232,
+      "percent": 4.4
     },
     {
       "name": "TypeScript",
       "lines": 32865,
-      "percent": 4.1
+      "percent": 3.2
+    },
+    {
+      "name": "C++",
+      "lines": 31930,
+      "percent": 3.2
     },
     {
       "name": "JavaScript",
       "lines": 26184,
-      "percent": 3.3
-    },
-    {
-      "name": "C#",
-      "lines": 21486,
-      "percent": 2.7
-    },
-    {
-      "name": "C",
-      "lines": 18345,
-      "percent": 2.3
-    },
-    {
-      "name": "Rust",
-      "lines": 16616,
-      "percent": 2.1
-    },
-    {
-      "name": "C++",
-      "lines": 16467,
-      "percent": 2.1
+      "percent": 2.6
     },
     {
       "name": "HTML",
       "lines": 8223,
-      "percent": 1.0
+      "percent": 0.8
     },
     {
       "name": "Other",
-      "lines": 5983,
-      "percent": 0.7
+      "lines": 9411,
+      "percent": 0.9
     }
   ]
 }
